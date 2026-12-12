@@ -215,3 +215,86 @@ html[lang="te"] .closing .script{font-size:30px}
 html[lang="te"] .family h2{font-size:25px}
 html[lang="te"] .venue h3{font-size:23px}
 @media(max-width:600px){.panel{padding:30px 22px}.family h2{font-size:26px}.invitation-line{font-size:22px}.section-heading{font-size:15px}.schedule .event-date{font-size:21px}.venue h3{font-size:25px}.hero .family-heading{font-size:19px}.opening-card .script{font-size:39px}.traditional-icon img{width:72px;height:86px}.card-icon.traditional-icon{height:95px;margin-bottom:16px}.closing .script{font-size:43px}}
+
+/* More compact reading flow, preserving comfortable mobile spacing. */
+.hero{padding-top:76px;padding-bottom:24px}
+.invocation{margin:10px 0 26px}
+.crest{width:140px;height:140px;margin:18px auto 24px}
+.hero .family-heading{margin:14px 0 10px}
+.hero .wedding-day{margin:10px 0}
+.hero h1.script{margin:16px auto;line-height:1.14}
+.hero h1 .couple-heart{margin:3px 0 7px}
+.hero-date{margin:18px 0 4px}
+.panel{margin-bottom:20px;padding:26px 26px}
+.panel::after{margin-top:16px;font-size:11px}
+.couple-photo{margin-bottom:20px;padding-bottom:12px}
+.couple-photo figcaption{padding-top:8px}
+.invitation-line{margin:4px auto 20px;line-height:1.55}
+.solo-frame{margin-top:22px;margin-bottom:16px}
+.solo-frame:has(#bridePhoto){margin-top:20px}
+.solo-frame:has(#groomPhoto){margin-top:16px}
+.family .smallcaps{margin:14px 0 4px}
+.family .heart{margin:20px 0}
+.family .groom-nickname{margin-bottom:9px!important}
+.countdown-section{margin:26px auto;padding:0 20px}
+.countdown-section .section-heading{margin-bottom:16px}
+.countdown>div{padding:9px 8px}
+.card-icon.traditional-icon{height:91px;margin-bottom:10px}
+.traditional-icon img{width:72px;height:86px}
+.schedule .section-heading{margin-bottom:11px}
+.schedule .dinner-location{margin-top:10px}
+.schedule .note{margin-top:8px}
+.venue .section-heading{margin-bottom:14px}
+.venue h3{margin-bottom:10px}
+.venue .button{margin-top:18px}
+.moments{padding-top:4px;padding-bottom:20px}
+.moments .section-heading{margin-bottom:16px}
+.closing{padding:4px 25px 100px}
+.closing .script{margin:12px 0}
+.closing .smallcaps{line-height:1.8}
+footer{padding:16px 20px}
+@media(max-width:600px){.hero{padding-top:76px;padding-bottom:20px}.invocation{margin-bottom:25px}.crest{width:135px;height:135px;margin-top:20px;margin-bottom:25px}.panel{padding:24px 22px;margin-bottom:18px}.countdown-section{margin:24px auto}.card-icon.traditional-icon{height:82px;margin-bottom:9px}.traditional-icon img{width:65px;height:78px}.family .heart{margin:17px 0}.couple-photo{margin-bottom:18px}.closing{padding-bottom:100px}}
+
+/* Clean classic typography: restrained serif names and readable details. */
+body{font-family:'Invitation Sans','Invitation Telugu',sans-serif;font-size:15px;line-height:1.8}
+.hero h1.script,.opening-card .script,.closing .script{font-family:'Bridal Display','Invitation Telugu',serif;font-weight:400;font-style:normal;letter-spacing:-.035em}
+.hero h1.script{font-size:clamp(45px,10vw,62px);line-height:1.25;margin:18px auto}
+.hero h1 .couple-name{font:inherit}
+.opening-card .script{font-size:clamp(27px,6.5vw,36px);line-height:1.5;letter-spacing:-.035em}
+.closing .script{font-size:clamp(29px,6.5vw,38px);line-height:1.5}
+.family h2,.venue h3{font-family:'Bridal Display','Invitation Telugu',serif;font-weight:400;letter-spacing:-.025em}
+.family h2{font-size:clamp(24px,5.5vw,30px);line-height:1.55}
+.section-heading,.family .smallcaps,.hero .family-heading,.wedding-day{font-family:'Invitation Sans','Invitation Telugu',sans-serif;font-weight:400;letter-spacing:.12em}
+.section-heading{font-size:12px}.hero .family-heading{font-size:17px;letter-spacing:.035em}.hero .wedding-day{font-size:11px;letter-spacing:.2em}
+.toolbar,.toolbar button,.button,.note,.countdown small,footer,#closePhoto,.auto-scroll,.music-toggle{font-family:'Invitation Sans','Invitation Telugu',sans-serif}
+.invitation-line{font-family:'Invitation Serif','Invitation Telugu',serif;font-size:23px;line-height:1.6}
+.family .groom-nickname{font-family:'Invitation Serif','Invitation Telugu',serif;font-style:normal;font-size:21px!important}
+html[lang="te"] .hero h1.script,html[lang="te"] .opening-card .script,html[lang="te"] .closing .script,html[lang="te"] .family h2,html[lang="te"] .section-heading,html[lang="te"] .family-heading,html[lang="te"] .venue h3{font-family:'Invitation Telugu',serif;letter-spacing:0}
+html[lang="te"] .hero h1.script{font-size:clamp(40px,10vw,58px);line-height:1.7}
+html[lang="te"] .opening-card .script{font-size:25px}html[lang="te"] .closing .script{font-size:28px}
+@media(max-width:600px){.opening-card .script{font-size:29px}.family h2{font-size:25px}.closing .script{font-size:30px}.invitation-line{font-size:21px}.section-heading{font-size:12px}.hero .family-heading{font-size:17px}}
+
+/* Compact event cards: details stay grouped, with no decorative empty rows. */
+.schedule,.venue{padding:19px 22px;margin-bottom:14px}
+.schedule::after,.venue::after{display:none}
+.schedule .card-icon.traditional-icon,.venue .card-icon.traditional-icon{width:60px;height:65px;margin:0 auto 5px}
+.schedule .traditional-icon img,.venue .traditional-icon img{width:52px;height:62px}
+.schedule .section-heading,.venue .section-heading{margin:0 0 8px;line-height:1.5}
+.schedule .event-date{font-size:21px;line-height:1.5;margin:0}
+.schedule .dinner-location{margin:7px auto 0;font-size:14px;line-height:1.5}
+.schedule .note{margin:6px 0 0;line-height:1.5!important}
+.venue h3{font-size:25px;line-height:1.35;margin:0 0 7px}
+.venue>p{font-size:14px;line-height:1.5}
+.venue .button{margin-top:13px;padding:10px 22px;min-height:44px}
+html[lang="te"] .schedule .event-date{line-height:1.65}
+@media(max-width:600px){.schedule,.venue{padding:17px 20px;margin-bottom:13px}.schedule .event-date{font-size:20px}.schedule .card-icon.traditional-icon,.venue .card-icon.traditional-icon{height:60px;margin-bottom:5px}.schedule .traditional-icon img,.venue .traditional-icon img{width:48px;height:58px}.venue h3{font-size:24px}.schedule .dinner-location{font-size:13px}}
+
+/* Keep the opening couple names together as one compact lockup. */
+.hero h1.script{margin:10px auto 12px;line-height:1.08}
+.hero h1.script .couple-name{margin:0;line-height:1.08}
+.hero h1.script .couple-heart{display:block;font-size:22px;line-height:1;margin:3px 0 5px}
+.hero .wedding-day{margin-bottom:8px}
+.hero-date{margin-top:12px}
+html[lang="te"] .hero h1.script{line-height:1.4}
+html[lang="te"] .hero h1.script .couple-name{line-height:1.4}
+html[lang="te"] .hero h1.script .couple-heart{line-height:1;margin:0}
