@@ -17,7 +17,7 @@ window.INVITATION = {
   address: 'Katravulapalli, Jaggampeta, Andhra Pradesh',
   maps: 'https://www.google.com/maps/dir/?api=1&destination=17.135646%2C82.084202',
   autoOpenDelay: 6000, // automatic entrance opening after six seconds
-  scrollSpeed: 66, // pixels per second
+  scrollSpeed: 43.65, // pixels per second
   couplePhoto: 'assets/optimized/couple-watercolour.jpg',
   groomPhoto: 'assets/optimized/groom-watercolour.jpg',
   gallery: ['assets/optimized/rings-watercolour.jpg', 'assets/optimized/petals-watercolour.jpg', 'assets/optimized/standing-watercolour.jpg'],
