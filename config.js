@@ -1,0 +1,29 @@
+// Bride-side invitation. Edit names, dates, venue, music and artwork here.
+// Local preview only; publish separately as pujitha-weds-prasad after approval.
+window.INVITATION = {
+  groom: 'Setti Durgaprasad', bride: 'Karri Devi Saipujitha',
+  groomNickname: 'Chinna', groomNicknameTelugu: 'చిన్నా',
+  groomTelugu: 'శెట్టి దుర్గాప్రసాద్', brideTelugu: 'కర్రి దేవి సాయి పూజిత',
+  groomFamily: 'Setti family', brideFamily: 'Karri family',
+  groomParents: 'Setti Subbarao & Setti Pushpavathi', brideParents: 'Karri Srinu (Late) & Karri Sita Ratnam',
+  groomParentsTelugu: 'శెట్టి సుబ్బారావు & శెట్టి పుష్పావతి',
+  brideParentsTelugu: 'కర్రి శ్రీను (స్వర్గీయులు) & కర్రి సీతారత్నం',
+  venueTelugu: 'శ్రీ సాయి అలేఖ్య ఫంక్షనల్ హాల్',
+  addressTelugu: 'కాట్రావులపల్లి, జగ్గంపేట, ఆంధ్రప్రదేశ్',
+  year: 2026, yearConfirmed: true,
+  dinnerTime: '7:00 PM onwards', dinnerTimeTelugu: 'సాయంత్రం 7:00 గంటల నుండి',
+  weddingISO: '2026-12-18T20:04:00+05:30',
+  venue: 'Sri Sai Alekhya Functional Hall',
+  address: 'Katravulapalli, Jaggampeta, Andhra Pradesh',
+  maps: 'https://www.google.com/maps/dir/?api=1&destination=17.135646%2C82.084202',
+  autoOpenDelay: 6000, // automatic entrance opening after six seconds
+  scrollSpeed: 66, // pixels per second
+  couplePhoto: 'assets/optimized/couple-watercolour.jpg',
+  groomPhoto: 'assets/optimized/groom-watercolour.jpg',
+  gallery: ['assets/optimized/rings-watercolour.jpg', 'assets/optimized/petals-watercolour.jpg', 'assets/optimized/standing-watercolour.jpg'],
+  bridePhoto: 'assets/optimized/bride-watercolour.jpg',
+  audio: {src:'assets/wedding-music.m4a', title:'Wedding background song', volume:0.35, license:'User supplied; permission to use confirmed'},
+  events: [
+    {name:'Wedding', te:'శుభ వివాహం', day:18, motif:'✧', time:'8:04 PM IST', wedding:true}
+  ]
+};
