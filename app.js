@@ -89,10 +89,11 @@ function syncMusic(){
 }
 async function playMusic(){
  try{await backgroundMusic.play();musicNeedsTap=false;syncMusic();}
- catch(error){musicNeedsTap=error.name==='NotAllowedError';syncMusic();}
+ catch(error){musicNeedsTap=error.name!=='NotSupportedError';syncMusic();}
 }
 if(c.audio?.src){
- backgroundMusic.preload='none';
+ backgroundMusic.preload='metadata';
+ backgroundMusic.setAttribute('playsinline','');
  backgroundMusic.src=c.audio.src;
  backgroundMusic.volume=c.audio.volume??0.35;
  backgroundMusic.title=c.audio.title||'Background music';

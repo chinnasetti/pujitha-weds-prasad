@@ -22,7 +22,7 @@ window.INVITATION = {
   groomPhoto: 'assets/optimized/groom-watercolour.jpg',
   gallery: ['assets/optimized/rings-watercolour.jpg', 'assets/optimized/petals-watercolour.jpg', 'assets/optimized/standing-watercolour.jpg'],
   bridePhoto: 'assets/optimized/bride-watercolour.jpg',
-  audio: {src:'assets/wedding-music.m4a', title:'Wedding background song', volume:0.35, license:'User supplied; permission to use confirmed'},
+  audio: {src:'assets/wedding-music.m4a?v=2', title:'Wedding background song', volume:0.35, license:'User supplied; permission to use confirmed'},
   events: [
     {name:'Wedding', te:'శుభ వివాహం', day:18, motif:'✧', time:'8:04 PM IST', wedding:true}
   ]
